@@ -1793,6 +1793,34 @@
       "status": "completed",
       "completedAt": "2026-11-28T00:07:00.000Z",
       "title": "【男性向け】マッチングアプリのビリヤード好きの書き方完全ガイド｜頻度・店舗・腕自慢回避・写真・ビリヤードデート接続・自己紹介テンプレ"
+    },
+    {
+      "slug": "fishing-date-guide-male",
+      "keyword": "釣り デート 男性",
+      "category": "date-talk",
+      "targetKeywords": [
+        "釣りデート",
+        "デート場所",
+        "男性"
+      ],
+      "priority": 50,
+      "status": "completed",
+      "completedAt": "2026-11-29T00:05:00.000Z",
+      "title": "【男性向け】釣りデート完全ガイド2026｜付き合う前の誘い方・釣り堀・海釣り公園・服装・半日・釣果自慢回避・予算・LINE例文"
+    },
+    {
+      "slug": "matching-app-fishing-profile-male",
+      "keyword": "マッチングアプリ 釣り プロフィール 男性",
+      "category": "matching-app",
+      "targetKeywords": [
+        "マッチングアプリ",
+        "プロフィール",
+        "釣り"
+      ],
+      "priority": 49,
+      "status": "completed",
+      "completedAt": "2026-11-29T00:05:00.000Z",
+      "title": "【男性向け】マッチングアプリの釣り好きの書き方完全ガイド｜頻度・施設・大物自慢回避・写真・釣りデート接続・自己紹介テンプレ"
     }
   ]
 }
