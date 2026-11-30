@@ -1821,6 +1821,34 @@
       "status": "completed",
       "completedAt": "2026-11-29T00:05:00.000Z",
       "title": "【男性向け】マッチングアプリの釣り好きの書き方完全ガイド｜頻度・施設・大物自慢回避・写真・釣りデート接続・自己紹介テンプレ"
+    },
+    {
+      "slug": "futsal-date-guide-male",
+      "keyword": "フットサル デート 男性",
+      "category": "date-talk",
+      "targetKeywords": [
+        "フットサルデート",
+        "デート場所",
+        "男性"
+      ],
+      "priority": 50,
+      "status": "completed",
+      "completedAt": "2026-11-30T00:06:30.000Z",
+      "title": "【男性向け】フットサルデート完全ガイド2026｜付き合う前の誘い方・コート選び・服装・レベル差・レンタル・90分・飲み会切り・予算・LINE例文"
+    },
+    {
+      "slug": "matching-app-futsal-profile-male",
+      "keyword": "マッチングアプリ フットサル プロフィール 男性",
+      "category": "matching-app",
+      "targetKeywords": [
+        "マッチングアプリ",
+        "プロフィール",
+        "フットサル"
+      ],
+      "priority": 49,
+      "status": "completed",
+      "completedAt": "2026-11-30T00:06:30.000Z",
+      "title": "【男性向け】マッチングアプリのフットサル好きの書き方完全ガイド｜頻度・サークル切り・飲み会回避・ケガ印象・写真・フットサルデート接続・自己紹介テンプレ"
     }
   ]
 }
