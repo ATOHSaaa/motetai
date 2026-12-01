@@ -1849,6 +1849,34 @@
       "status": "completed",
       "completedAt": "2026-11-30T00:06:30.000Z",
       "title": "【男性向け】マッチングアプリのフットサル好きの書き方完全ガイド｜頻度・サークル切り・飲み会回避・ケガ印象・写真・フットサルデート接続・自己紹介テンプレ"
+    },
+    {
+      "slug": "basketball-date-guide-male",
+      "keyword": "バスケ デート 男性",
+      "category": "date-talk",
+      "targetKeywords": [
+        "バスケデート",
+        "デート場所",
+        "男性"
+      ],
+      "priority": 50,
+      "status": "completed",
+      "completedAt": "2026-12-01T00:06:02.643Z",
+      "title": "【男性向け】バスケデート完全ガイド2026｜付き合う前の誘い方・観戦・シュート練習・コートレンタル・席選び・ルール講義回避・予算・LINE例文"
+    },
+    {
+      "slug": "matching-app-basketball-profile-male",
+      "keyword": "マッチングアプリ バスケ プロフィール 男性",
+      "category": "matching-app",
+      "targetKeywords": [
+        "マッチングアプリ",
+        "プロフィール",
+        "バスケ"
+      ],
+      "priority": 49,
+      "status": "completed",
+      "completedAt": "2026-12-01T00:06:02.644Z",
+      "title": "【男性向け】マッチングアプリのバスケ好きの書き方完全ガイド｜観戦とプレー・頻度・身長自慢回避・NBA独り言・写真・バスケデート接続・自己紹介テンプレ"
     }
   ]
 }
