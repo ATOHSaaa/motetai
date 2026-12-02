@@ -144,27 +144,18 @@ ENSPORTS事例のように<strong>チームを2つ以上書きすぎる</strong>
 はじめまして。地元のサッカークラブを月1〜2回観戦しています。平日は配信でゆっくり見る日もあります。
 ルール説明は頼まれたら要点だけ。一緒に盛り上がれる方と会えたら嬉しいです。
 デートはゆっくり話せるカフェからが希望です。慣れてからスタジアム観戦も考えています。
-```
-
-#### パターンB：グラウンド・サークル中心
-
-```text
+<div class="template-block" role="note" aria-label="コピー用テンプレート"><p class="template-label">コピー用テンプレート</p><div class="template-body"><div class="template-spacer" aria-hidden="true"></div><p class="template-line">#### パターンB：グラウンド・サークル中心</p><div class="template-spacer" aria-hidden="true"></div></div></div>
+text
 はじめまして。駅近のグラウンドでサークルに月2ほど出ています。勝負より、パスしながら話す時間が好きです。
 フットサルは別日で、11人制と混ぜず楽しんでいます。
 まずはカフェで会えたら嬉しいです。サークル全試合へのお誘いは交際が深まってからで大丈夫です。
-```
-
-#### パターンC：未経験・観戦初心者歓迎
-
-```text
+<div class="template-block" role="note" aria-label="コピー用テンプレート"><p class="template-label">コピー用テンプレート</p><div class="template-body"><div class="template-spacer" aria-hidden="true"></div><p class="template-line">#### パターンC：未経験・観戦初心者歓迎</p><div class="template-spacer" aria-hidden="true"></div></div></div>
+text
 はじめまして。サッカー観戦は月2ほど。サッカーに詳しくない方とも、説明しすぎず一緒に楽しみたいです。
 スポーツバー常連ではなく、スタジアムか家で見ることが多いです。
 デートは食事や散歩から会えたら嬉しいです。応援チームは地元1クラブを応援しています。
-```
-
-#### パターンD：婚活・真剣交際
-
-```text
+<div class="template-block" role="note" aria-label="コピー用テンプレート"><p class="template-label">コピー用テンプレート</p><div class="template-body"><div class="template-spacer" aria-hidden="true"></div><p class="template-line">#### パターンD：婚活・真剣交際</p><div class="template-spacer" aria-hidden="true"></div></div></div>
+text
 真剣に交際を考えて登録しています。休日の半日は観戦か読書です。
 遠征より駅近のスタジアムが多く、試合後は食事で締める派です。
 まずはカフェでゆっくり話したいです。サッカー以外の話題も大切にしています。

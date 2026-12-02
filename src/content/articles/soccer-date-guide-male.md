@@ -284,14 +284,12 @@ tags: ["サッカー", "サッカーデート", "Jリーグ", "デート", "男�
 今度、地元Jリーグの試合を一緒に見に行きませんか？
 メインスタンドの中層あたりで、全体が見やすい席を取ろうと思っています。ルールや戦術は説明しすぎませんので、盛り上がったところだけ共有できたら嬉しいです。
 終わったら駅近で食事に寄りたいです。スポーツバーには行かず、ゆっくり話せる所がいいです。土曜の午後か平日夜、都合のいい日ありますか？
-```
-
-```text
+<div class="template-block" role="note" aria-label="コピー用テンプレート"><p class="template-label">コピー用テンプレート</p><div class="template-body"><div class="template-spacer" aria-hidden="true"></div></div></div>
+text
 観戦が好きでしたらまた別の試合でもいいですし、慣れてきたらキック練習施設で60〜90分ゆるくしませんか？
 勝負はしません。外れても笑い合えるペースで、終わったらカフェで話したいです。
-```
-
-```text
+<div class="template-block" role="note" aria-label="コピー用テンプレート"><p class="template-label">コピー用テンプレート</p><div class="template-body"><div class="template-spacer" aria-hidden="true"></div></div></div>
+text
 今日ありがとうございました。0-0でもハーフタイムで話しやすくてよかったです。
 また落ち着いて話せるカフェや、別の試合でも会えたら嬉しいです。
 ```
