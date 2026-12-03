@@ -168,27 +168,18 @@ tags: ["マッチングアプリ", "プロフィール", "野球", "男性", "�
 ルール説明は頼まれたら要点だけ。一緒に盛り上がれる方と会えたら嬉しいです。
 デートはゆっくり話せるカフェからが希望です。慣れてから球場観戦も考えています。
 シーズン中も週末の半日はカフェや散歩に使いたいです。
-```
-
-#### パターンB：草野球・社会人野球中心
-
-```text
+<div class="template-block" role="note" aria-label="コピー用テンプレート"><p class="template-label">コピー用テンプレート</p><div class="template-body"><div class="template-spacer" aria-hidden="true"></div><p class="template-line">#### パターンB：草野球・社会人野球中心</p><div class="template-spacer" aria-hidden="true"></div></div></div>
+text
 はじめまして。駅近の市民球場で社会人野球に月2ほど出ています。勝負より、塁上で話す時間が好きです。
 プロ野球観戦は別日で、プレーと混ぜず楽しんでいます。
 まずはカフェで会えたら嬉しいです。チーム全試合へのお誘いは交際が深まってからで大丈夫です。
-```
-
-#### パターンC：未経験・観戦初心者歓迎
-
-```text
+<div class="template-block" role="note" aria-label="コピー用テンプレート"><p class="template-label">コピー用テンプレート</p><div class="template-body"><div class="template-spacer" aria-hidden="true"></div><p class="template-line">#### パターンC：未経験・観戦初心者歓迎</p><div class="template-spacer" aria-hidden="true"></div></div></div>
+text
 はじめまして。野球観戦は月2ほど。野球に詳しくない方とも、解説しすぎず一緒に楽しみたいです。
 居酒屋観戦常連ではなく、球場か家で見ることが多いです。
 デートは食事や散歩から会えたら嬉しいです。応援は地元1球団です。
-```
-
-#### パターンD：婚活・真剣交際
-
-```text
+<div class="template-block" role="note" aria-label="コピー用テンプレート"><p class="template-label">コピー用テンプレート</p><div class="template-body"><div class="template-spacer" aria-hidden="true"></div><p class="template-line">#### パターンD：婚活・真剣交際</p><div class="template-spacer" aria-hidden="true"></div></div></div>
+text
 真剣に交際を考えて登録しています。休日の半日は観戦か読書です。
 遠征より地元球場が多く、試合後は食事で締める派です。
 まずはカフェでゆっくり話したいです。野球以外の話題も大切にしています。

@@ -302,14 +302,12 @@ tags: ["野球", "野球デート", "NPB", "デート", "男性", "アクティ�
 今度、地元球場の試合を一緒に見に行きませんか？
 内野の上の方か2塁側中層で、全体が見やすい席を取ろうと思っています。ルールや審判の話はしすぎませんので、盛り上がったところだけ共有できたら嬉しいです。
 終わったら駅近で食事に寄りたいです。ビールコールやスポーツバーには行かず、ゆっくり話せる所がいいです。土曜のデイゲームか平日ナイター、都合のいい日ありますか？
-```
-
-```text
+<div class="template-block" role="note" aria-label="コピー用テンプレート"><p class="template-label">コピー用テンプレート</p><div class="template-body"><div class="template-spacer" aria-hidden="true"></div></div></div>
+text
 観戦が好きでしたらまた別の試合でもいいですし、慣れてきたらバッティングセンターで60〜90分ゆるく打ちませんか？
 打球速度の勝負はしません。外れても笑い合えるペースで、終わったらカフェで話したいです。
-```
-
-```text
+<div class="template-block" role="note" aria-label="コピー用テンプレート"><p class="template-label">コピー用テンプレート</p><div class="template-body"><div class="template-spacer" aria-hidden="true"></div></div></div>
+text
 今日ありがとうございました。1-0のままでも7回のストレッチで話しやすくてよかったです。
 また落ち着いて話せるカフェや、別の試合でも会えたら嬉しいです。
 ```

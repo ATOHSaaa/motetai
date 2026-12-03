@@ -1905,6 +1905,34 @@
       "status": "completed",
       "completedAt": "2026-12-02T00:07:00.000Z",
       "title": "【男性向け】マッチングアプリのサッカー好きの書き方完全ガイド｜観戦とプレー・フットサル切り分け・チーム名1つ・スポーツバー回避・写真・サッカーデート接続・自己紹介テンプレ"
+    },
+    {
+      "slug": "baseball-date-guide-male",
+      "keyword": "野球 デート 男性",
+      "category": "date-talk",
+      "targetKeywords": [
+        "野球デート",
+        "デート場所",
+        "男性"
+      ],
+      "priority": 50,
+      "status": "completed",
+      "completedAt": "2026-12-03T00:06:00.000Z",
+      "title": "【男性向け】野球デート完全ガイド2026｜付き合う前の誘い方・NPB観戦・席選び・セブンイニング・審判批判回避・球場グルメ・バッティングセンター・予算・LINE例文"
+    },
+    {
+      "slug": "matching-app-baseball-profile-male",
+      "keyword": "マッチングアプリ 野球 プロフィール 男性",
+      "category": "matching-app",
+      "targetKeywords": [
+        "マッチングアプリ",
+        "プロフィール",
+        "野球"
+      ],
+      "priority": 49,
+      "status": "completed",
+      "completedAt": "2026-12-03T00:06:00.000Z",
+      "title": "【男性向け】マッチングアプリの野球好きの書き方完全ガイド｜観戦と草野球・打ちっ放し切り分け・チーム名1つ・居酒屋観戦回避・シーズン中休日・写真・野球デート接続・自己紹介テンプレ"
     }
   ]
 }
